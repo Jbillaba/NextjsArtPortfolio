@@ -13,7 +13,7 @@ export default function Page() {
                   height={800}
                 />
             </div>
-            <div className="space-y-5" >
+            <div className={`space-y-5 pt-10 text-xl`} >
                 <p>
                     Andreia de Matos (b. 1997, Lisbon, Portugal) is a multi-disciplinary illustrator based in North New Jersey. They hold a BFA in Illustration with a Concentration in Theatre from the Maryland Institute College of Art. They have worked with local community business owners to create signage and illustrations for their shops.
                 </p>

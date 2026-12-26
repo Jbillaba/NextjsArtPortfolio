@@ -32,6 +32,7 @@ export default function ArtCards({ foodData, selectedData }) {
   return ( 
   <>
     <Lightbox
+      plugins={[Captions]}
       controller={{closeOnBackdropClick: true}}
       captions={{descriptionTextAlign: 'end'}}
       slides={artworks}
